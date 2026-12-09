@@ -1,0 +1,24 @@
+EchoCrosshairX – Nutzungsbedingungen
+Copyright (c) 2026 EchoCrosshairX. Alle Rechte vorbehalten.
+
+1. Nutzung
+   Du darfst EchoCrosshairX kostenlos herunterladen, installieren und für private
+   Zwecke verwenden.
+
+2. Nicht erlaubt
+   - Die Software zu verkaufen, zu vermieten oder als eigene auszugeben.
+   - Die Software verändert oder in anderen Paketen weiterzuverbreiten
+     (bitte stattdessen auf die offizielle Download-Seite verlinken).
+   - Die Software zu dekompilieren, zu disassemblieren oder anderweitig
+     zurückzuentwickeln, soweit dies gesetzlich nicht ausdrücklich erlaubt ist.
+   - Logo und Name „EchoCrosshairX“ für eigene Produkte zu verwenden.
+
+3. Spielregeln
+   EchoCrosshairX greift nicht in Spiele ein. Einige Spiele und Turniere verbieten
+   externe Fadenkreuze jedoch in ihren Regeln. Du bist selbst dafür verantwortlich,
+   die Regeln des jeweiligen Spiels einzuhalten.
+
+4. Keine Gewährleistung
+   Die Software wird „wie sie ist“ bereitgestellt, ohne Gewährleistung jeglicher Art.
+   Soweit gesetzlich zulässig, wird keine Haftung für Schäden übernommen, die durch
+   die Nutzung der Software entstehen.
