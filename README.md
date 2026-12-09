@@ -22,6 +22,11 @@
 </p>
 
 <p align="center">
+  <img src="docs/screenshot-sens.png" alt="Echo Sens – Sensitivity-Umrechner" width="445">
+  <img src="docs/screenshot-mouse.png" alt="Maus-Test – Polling-Rate und Klick-Test" width="445">
+</p>
+
+<p align="center">
   <img src="docs/screenshot-loader.png" alt="Echo Crosshair – Lade-Screen" width="300">
 </p>
 
@@ -30,6 +35,14 @@
 Echo Crosshair legt ein eigenes Fadenkreuz als durchsichtiges Fenster über deinen Bildschirm – zum Beispiel für Spiele ohne (gutes) Fadenkreuz. Das Overlay ist **klick-durchlässig** und lässt sich jederzeit per Hotkey ein- und ausblenden.
 
 > **Kein Cheat:** Echo Crosshair greift **nicht** in Spiele ein – kein Auslesen von Spielspeicher, keine Eingabe-Automatisierung, keine DLL-Injection. Es ist ein normales Windows-Fenster, das über anderen Programmen liegt.
+
+## Module
+
+| Modul | Was es kann |
+|---|---|
+| 🎯 **Crosshair** | Fadenkreuz-Overlay gestalten – Formen, Farben, Vorlagen, Profile |
+| 📐 **Echo Sens** | Sensitivity zwischen CS2, Valorant, Apex, Overwatch 2, CoD, TF2 und Quake umrechnen – inkl. cm/360° und eDPI |
+| 🖱️ **Maus-Test** | Polling-Rate live messen, Klick-/Tasten-Test, Klicks pro Sekunde, Doppelklick-Defekt-Erkennung, Scrollrad-Test |
 
 ## Funktionen
 
