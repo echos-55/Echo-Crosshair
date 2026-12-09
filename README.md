@@ -15,6 +15,16 @@
 
 ---
 
+## Vorschau
+
+<p align="center">
+  <img src="docs/screenshot-main.png" alt="EchoCrosshairX – Crosshair-Editor mit Live-Vorschau" width="900">
+</p>
+
+<p align="center">
+  <img src="docs/screenshot-loader.png" alt="EchoCrosshairX – Lade-Screen" width="300">
+</p>
+
 ## Was ist EchoCrosshairX?
 
 EchoCrosshairX legt ein eigenes Fadenkreuz als durchsichtiges Fenster über deinen Bildschirm – zum Beispiel für Spiele ohne (gutes) Fadenkreuz. Das Overlay ist **klick-durchlässig** und lässt sich jederzeit per Hotkey ein- und ausblenden.
