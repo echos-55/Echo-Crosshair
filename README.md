@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/logo.png" width="128" alt="EchoCrosshairX Logo">
+  <img src="docs/logo.png" width="128" alt="Echo Crosshair Logo">
 </p>
 
-<h1 align="center">EchoCrosshairX</h1>
+<h1 align="center">Echo Crosshair</h1>
 
 <p align="center">
   <b>Frei gestaltbares Fadenkreuz-Overlay für Windows</b><br>
@@ -18,18 +18,18 @@
 ## Vorschau
 
 <p align="center">
-  <img src="docs/screenshot-main.png" alt="EchoCrosshairX – Crosshair-Editor mit Live-Vorschau" width="900">
+  <img src="docs/screenshot-main.png" alt="Echo Crosshair – Crosshair-Editor mit Live-Vorschau" width="900">
 </p>
 
 <p align="center">
-  <img src="docs/screenshot-loader.png" alt="EchoCrosshairX – Lade-Screen" width="300">
+  <img src="docs/screenshot-loader.png" alt="Echo Crosshair – Lade-Screen" width="300">
 </p>
 
-## Was ist EchoCrosshairX?
+## Was ist Echo Crosshair?
 
-EchoCrosshairX legt ein eigenes Fadenkreuz als durchsichtiges Fenster über deinen Bildschirm – zum Beispiel für Spiele ohne (gutes) Fadenkreuz. Das Overlay ist **klick-durchlässig** und lässt sich jederzeit per Hotkey ein- und ausblenden.
+Echo Crosshair legt ein eigenes Fadenkreuz als durchsichtiges Fenster über deinen Bildschirm – zum Beispiel für Spiele ohne (gutes) Fadenkreuz. Das Overlay ist **klick-durchlässig** und lässt sich jederzeit per Hotkey ein- und ausblenden.
 
-> **Kein Cheat:** EchoCrosshairX greift **nicht** in Spiele ein – kein Auslesen von Spielspeicher, keine Eingabe-Automatisierung, keine DLL-Injection. Es ist ein normales Windows-Fenster, das über anderen Programmen liegt.
+> **Kein Cheat:** Echo Crosshair greift **nicht** in Spiele ein – kein Auslesen von Spielspeicher, keine Eingabe-Automatisierung, keine DLL-Injection. Es ist ein normales Windows-Fenster, das über anderen Programmen liegt.
 
 ## Funktionen
 
@@ -46,11 +46,11 @@ EchoCrosshairX legt ein eigenes Fadenkreuz als durchsichtiges Fenster über dein
 
 ## Installation
 
-1. Unter **[Releases](../../releases/latest)** die Datei `EchoCrosshairX-Setup-x.y.z.exe` herunterladen.
+1. Unter **[Releases](../../releases/latest)** die Datei `EchoCrosshair-Setup-x.y.z.exe` herunterladen.
 2. Setup starten und den Anweisungen folgen (keine Admin-Rechte nötig).
-3. Fertig – EchoCrosshairX findest du im Startmenü und als Symbol unten rechts im Tray.
+3. Fertig – Echo Crosshair findest du im Startmenü und als Symbol unten rechts im Tray.
 
-Alternativ gibt es eine **portable Version** als ZIP (entpacken und `EchoCrosshairX.exe` starten).
+Alternativ gibt es eine **portable Version** als ZIP (entpacken und `EchoCrosshair.exe` starten).
 
 ### Windows-Warnung „Der Computer wurde durch Windows geschützt“
 
@@ -71,10 +71,10 @@ Die Datei ist (noch) nicht digital signiert, deshalb zeigt Windows SmartScreen b
 Stelle das Spiel auf **„Fenster“** oder **„Randloses Vollbild / Borderless“**. Im exklusiven Vollbildmodus können normale Fenster nicht über dem Spiel angezeigt werden.
 
 **Kann ich deswegen gebannt werden?**
-EchoCrosshairX verändert keine Spieldateien und greift nicht in Spiele ein. Einige Wettkampf-Spiele und Turniere **verbieten externe Fadenkreuze aber in ihren Regeln** – prüfe bitte die Regeln deines Spiels, bevor du das Overlay dort verwendest.
+Echo Crosshair verändert keine Spieldateien und greift nicht in Spiele ein. Einige Wettkampf-Spiele und Turniere **verbieten externe Fadenkreuze aber in ihren Regeln** – prüfe bitte die Regeln deines Spiels, bevor du das Overlay dort verwendest.
 
 **Wo werden meine Profile gespeichert?**
-Standardmäßig unter `%AppData%\EchoCrosshairX`. Den Ordner kannst du in den Einstellungen unter *Speicherort* ändern. Bei einer Deinstallation bleiben deine Profile erhalten.
+Standardmäßig unter `%AppData%\EchoCrosshair`. Den Ordner kannst du in den Einstellungen unter *Speicherort* ändern. Bei einer Deinstallation bleiben deine Profile erhalten.
 
 ## Systemanforderungen
 
@@ -83,8 +83,8 @@ Standardmäßig unter `%AppData%\EchoCrosshairX`. Den Ordner kannst du in den Ei
 
 ## Lizenz
 
-EchoCrosshairX ist **kostenlose, proprietäre Software** – der Quellcode ist nicht öffentlich.
+Echo Crosshair ist **kostenlose, proprietäre Software** – der Quellcode ist nicht öffentlich.
 Download und private Nutzung sind erlaubt, Weiterverkauf, veränderte Weitergabe und Rückentwicklung nicht.
 Details: [LICENSE.txt](LICENSE.txt)
 
-© 2026 EchoCrosshairX. Alle Rechte vorbehalten.
+© 2026 Echo Crosshair. Alle Rechte vorbehalten.
