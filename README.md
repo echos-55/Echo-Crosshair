@@ -42,6 +42,7 @@ Echo Crosshair legt ein eigenes Fadenkreuz als durchsichtiges Fenster über dein
 - ⌨️ **Globaler Hotkey** – Standard `Strg + Alt + X`, frei änderbar
 - 🖼️ **Backcover** – Gaming-Hintergründe für die App oder eigenes Bild
 - 🕒 **Extras** – Uhr & Sitzungszeit im Overlay, Pausen-Erinnerung, Autostart mit Windows
+- 🔄 **Automatische Updates** – neue Versionen werden erkannt, geprüft (SHA-256) und mit einem Klick installiert
 - 💾 **Eigener Speicherort** – z. B. OneDrive-Ordner, um Profile auf mehreren PCs zu nutzen
 
 ## Installation
